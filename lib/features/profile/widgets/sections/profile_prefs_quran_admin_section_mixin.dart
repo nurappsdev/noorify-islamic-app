@@ -1,6 +1,6 @@
 part of '../../screens/profile_preferences_screen.dart';
 
-/// 'Quran Learning' card, admin section, and logout button.
+/// 'Quran Learning' card and logout button.
 mixin ProfilePrefsQuranAdminSectionMixin
     on
         State<ProfilePreferencesScreen>,
@@ -80,44 +80,6 @@ mixin ProfilePrefsQuranAdminSectionMixin
             );
           },
         ),
-      ),
-    ];
-  }
-
-  List<Widget> _buildAdminSection() {
-    return [
-      StreamBuilder<bool>(
-        stream: _adminStream,
-        builder: (context, snapshot) {
-          final isAdmin = snapshot.data ?? false;
-          if (!isAdmin) return const SizedBox.shrink();
-          return Column(
-            children: [
-              _sectionLabel(
-                _text(
-                  'Admin',
-                  '\u0985\u09cd\u09af\u09be\u09a1\u09ae\u09bf\u09a8',
-                ),
-              ),
-              _sectionCard(
-                child: _rowTile(
-                  icon: Icons.admin_panel_settings_outlined,
-                  title: _text(
-                    'Admin Panel',
-                    '\u0985\u09cd\u09af\u09be\u09a1\u09ae\u09bf\u09a8 \u09aa\u09cd\u09af\u09be\u09a8\u09c7\u09b2',
-                  ),
-                  subtitle: _text(
-                    'Manage announcements, quizzes and users',
-                    '\u0985\u09cd\u09af\u09be\u09a8\u09be\u0989\u09a8\u09cd\u09b8\u09ae\u09c7\u09a8\u09cd\u099f, \u0995\u09c1\u0987\u099c \u0993 \u0987\u0989\u099c\u09be\u09b0 \u09aa\u09b0\u09bf\u099a\u09be\u09b2\u09a8\u09be \u0995\u09b0\u09c1\u09a8',
-                  ),
-                  onTap: () {
-                    Navigator.of(context).pushNamed(RouteNames.adminPanel);
-                  },
-                ),
-              ),
-            ],
-          );
-        },
       ),
     ];
   }

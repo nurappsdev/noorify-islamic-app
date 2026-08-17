@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'package:first_project/core/theme/brand_colors.dart';
 import 'package:first_project/core/constants/route_names.dart';
-import 'package:first_project/features/auth/services/auth_service.dart';
+import 'package:first_project/features/auth/data/services/auth_service.dart';
 import 'package:first_project/shared/services/app_globals.dart';
 
 Widget bottomNav(BuildContext context, int active, {ValueChanged<int>? onTap}) {

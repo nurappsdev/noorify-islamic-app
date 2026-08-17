@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'route_names.dart';
 import 'package:first_project/features/profile/screens/edit_profile_screen.dart';
 import 'package:first_project/features/legal/screens/about_screen.dart';
-import 'package:first_project/features/admin/screens/admin_panel_screen.dart';
 import 'package:first_project/features/asmaul_husna/screens/asma_screen.dart';
 import 'package:first_project/features/dua/screens/dua_screen.dart';
 import 'package:first_project/features/tasbih/screens/tasbih_screen.dart';
@@ -20,8 +19,9 @@ import 'package:first_project/features/splash/screens/ramadan_splash_screen.dart
 import 'package:first_project/features/onboarding/screens/onboarding_hadith_screen.dart';
 import 'package:first_project/features/onboarding/screens/onboarding_language_screen.dart';
 import 'package:first_project/features/onboarding/screens/onboarding_location_screen.dart';
-import 'package:first_project/features/auth/screens/signin_screen.dart';
-import 'package:first_project/features/auth/screens/signup_screen.dart';
+import 'package:first_project/features/auth/presentation/screens/email_verification_screen.dart';
+import 'package:first_project/features/auth/presentation/screens/signin_screen.dart';
+import 'package:first_project/features/auth/presentation/screens/signup_screen.dart';
 import 'package:first_project/shared/services/app_globals.dart';
 import 'package:first_project/shared/widgets/home_shell.dart';
 
@@ -54,6 +54,8 @@ class AppRoutes {
         return _page(const SignInScreen(), settings);
       case RouteNames.signUp:
         return _page(const SignupScreen(), settings);
+      case RouteNames.emailVerification:
+        return _page(const EmailVerificationScreen(), settings);
       case RouteNames.preferences:
         return _page(HomeShell(initialIndex: _tabProfile), settings);
       case RouteNames.editProfile:
@@ -97,8 +99,6 @@ class AppRoutes {
         return _page(const PrivacyPolicyScreen(), settings);
       case RouteNames.about:
         return _page(const AboutScreen(), settings);
-      case RouteNames.adminPanel:
-        return _page(const AdminPanelScreen(), settings);
       default:
         return _page(const HomeShell(initialIndex: _tabHome), settings);
     }

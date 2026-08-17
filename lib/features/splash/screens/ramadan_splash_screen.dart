@@ -3,10 +3,8 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import 'package:first_project/core/constants/route_names.dart';
 import 'package:first_project/core/utils/app_text.dart';
 import 'package:first_project/features/splash/utils/post_splash_route.dart';
-import 'package:first_project/shared/services/app_globals.dart';
 
 class RamadanSplashScreen extends StatefulWidget {
   const RamadanSplashScreen({super.key});
@@ -29,11 +27,7 @@ class _RamadanSplashScreenState extends State<RamadanSplashScreen> {
   Future<void> _openNextAfterDelay() async {
     await Future<void>.delayed(_splashDuration);
     if (!mounted) return;
-    // First launch shows the onboarding flow; afterwards we go straight to the
-    // auth gate. Onboarding resolves the post-splash route itself when it ends.
-    final nextRoute = onboardingCompletedNotifier.value
-        ? await resolvePostSplashRoute()
-        : RouteNames.onboardingHadith;
+    final nextRoute = await resolvePostSplashRoute();
     if (!mounted) return;
     Navigator.of(context).pushReplacementNamed(nextRoute);
   }

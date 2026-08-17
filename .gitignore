@@ -1,0 +1,46 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# Android/Gradle
+android/.gradle/
+android/local.properties
+android/**/build/
+
+# iOS/macOS generated and user state
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/ephemeral/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+macos/Flutter/Generated.xcconfig
+macos/Flutter/flutter_export_environment.sh
+macos/Flutter/ephemeral/
+macos/Runner.xcworkspace/xcuserdata/
+macos/Runner.xcodeproj/xcuserdata/
+
+# IDE/user files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/caches/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local/generated review artifacts
+temp_*.json
+temp_repo_*.json
+devImg/
+
+# Logs
+*.log
+
+config.bat
+node_modules

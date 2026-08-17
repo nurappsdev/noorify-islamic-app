@@ -6,10 +6,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:provider/provider.dart';
 
-import 'package:first_project/features/admin/services/admin_role_service.dart';
-import 'package:first_project/features/auth/services/auth_service.dart';
+import 'package:first_project/features/auth/data/services/auth_service.dart';
 import 'package:first_project/features/family/models/family_member.dart';
-import 'package:first_project/features/family/models/family_relation.dart';
 import 'package:first_project/features/family/services/family_service.dart';
 import 'package:first_project/features/profile/widgets/change_password_dialog.dart';
 import 'package:first_project/shared/providers/language_provider.dart';
@@ -73,7 +71,6 @@ class _ProfilePreferencesScreenState extends State<ProfilePreferencesScreen>
                     ..._buildGeneralSection(),
                     ..._buildPrayerSettingSection(),
                     ..._buildQuranLearningSection(),
-                    ..._buildAdminSection(),
                     ..._buildLogoutSection(),
                   ],
                 ),

@@ -2,7 +2,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import 'package:first_project/features/auth/services/auth_service.dart';
+import 'package:first_project/features/auth/data/services/auth_service.dart';
 
 /// Shows the change-password dialog. Returns true when the password was
 /// successfully updated.

@@ -6,7 +6,6 @@ import 'package:provider/provider.dart';
 
 import 'package:first_project/features/islamic_quiz/models/quiz_banks.dart';
 import 'package:first_project/features/islamic_quiz/models/quiz_question.dart';
-import 'package:first_project/features/islamic_quiz/services/quiz_admin_service.dart';
 import 'package:first_project/features/islamic_quiz/services/quiz_attempt_service.dart';
 import 'package:first_project/features/islamic_quiz/widgets/quiz_components.dart';
 import 'package:first_project/features/islamic_quiz/widgets/quiz_menu_views.dart';
@@ -82,16 +81,9 @@ class _IslamicQuizScreenState extends State<IslamicQuizScreen> {
       _stage = _Stage.quiz;
     });
 
-    // Admin-added questions live in Firestore; offline or on error the
-    // bundled bank alone is used.
-    var remote = const <QuizQuestion>[];
-    try {
-      remote = await QuizAdminService.instance.fetchActiveQuestions(topic);
-    } catch (_) {}
-
     if (!mounted || _stage != _Stage.quiz) return;
     setState(() {
-      _questions = [...questionsForTopic(topic), ...remote];
+      _questions = questionsForTopic(topic);
     });
     _startTimer();
   }

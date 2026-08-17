@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 abstract final class BrandColors {
-  static const primary = Color(0xFF1EA8B8);
+  static const primary = Color(0xFFA1AD59);
   static const primaryDark = Color(0xFF188DA8);
   static const primaryLight = Color(0xFF7ED9EE);
 

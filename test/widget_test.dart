@@ -10,19 +10,19 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 
 import 'package:first_project/main.dart';
-import 'package:first_project/features/home/screens/daily_activity_screen.dart';
+import 'package:first_project/features/auth/presentation/screens/signin_screen.dart';
 import 'package:first_project/shared/providers/app_providers.dart';
 import 'package:first_project/shared/services/app_globals.dart';
 
 void main() {
-  testWidgets('Shows splash then opens Daily Activity home', (
+  testWidgets('Shows splash then opens sign in screen', (
     WidgetTester tester,
   ) async {
     final view = tester.view;
     view.physicalSize = const Size(1080, 2400);
     view.devicePixelRatio = 1.0;
     final previousOnboardingCompleted = onboardingCompletedNotifier.value;
-    onboardingCompletedNotifier.value = true;
+    onboardingCompletedNotifier.value = false;
     addTearDown(() {
       view.resetPhysicalSize();
       view.resetDevicePixelRatio();
@@ -38,6 +38,6 @@ void main() {
     await tester.pump(const Duration(milliseconds: 1900));
     await tester.pump();
 
-    expect(find.byType(DailyActivityScreen), findsOneWidget);
+    expect(find.byType(SignInScreen), findsOneWidget);
   });
 }

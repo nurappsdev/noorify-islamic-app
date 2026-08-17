@@ -6,6 +6,7 @@ class RouteNames {
   static const onboardingLocation = '/onboarding/location';
   static const signIn = '/signin';
   static const signUp = '/signup';
+  static const emailVerification = '/email-verification';
   static const preferences = '/preferences';
   static const editProfile = '/edit-profile';
   static const activity = '/activity';
@@ -27,5 +28,4 @@ class RouteNames {
   static const findMosque = '/find-mosque';
   static const privacyPolicy = '/privacy-policy';
   static const about = '/about';
-  static const adminPanel = '/admin-panel';
 }
