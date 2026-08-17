@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "203908439458",
+    "project_id": "noorify-ff933",
+    "storage_bucket": "noorify-ff933.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203908439458:android:27de5ac121d150f9f866fb",
+        "android_client_info": {
+          "package_name": "com.noorify.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "203908439458-7jh9atflk2ku48ctaanshi3ad629i4ht.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.noorify.app",
+            "certificate_hash": "62ebd257ca903b8c10dd2be11396ad8ad411280b"
+          }
+        },
+        {
+          "client_id": "203908439458-oapcuijs7kfn9c3pif1l0rbeuc3dvh08.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0OQUZO5YCbySzzyrKUuoRgWtJFCGBAqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "203908439458-oapcuijs7kfn9c3pif1l0rbeuc3dvh08.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
