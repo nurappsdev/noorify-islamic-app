@@ -23,7 +23,7 @@ macos/Flutter/flutter_export_environment.sh
 macos/Flutter/ephemeral/
 macos/Runner.xcworkspace/xcuserdata/
 macos/Runner.xcodeproj/xcuserdata/
-
+.vscode
 # IDE/user files
 .idea/workspace.xml
 .idea/tasks.xml
